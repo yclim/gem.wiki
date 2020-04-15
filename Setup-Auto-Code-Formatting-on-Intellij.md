@@ -12,6 +12,10 @@ Intellij setup (Make editor style and reformat code match google code format sty
 ![](https://user-images.githubusercontent.com/4500007/79066579-a4aa3b80-7ceb-11ea-93f4-f382b41ecb22.png)
 ![](https://user-images.githubusercontent.com/4500007/79066582-a673ff00-7ceb-11ea-9a98-b6d62adf91c4.png)
 
+# Tslint in Intellij
+Ensure  tslint  is enabled in Intellij
+![](https://user-images.githubusercontent.com/4500007/79288095-62a21500-7ef8-11ea-9c20-30d7d784ca76.png)
+
 
 
 
